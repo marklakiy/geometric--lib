@@ -23,3 +23,19 @@ jobs:
 
       - name: Run unit tests
         run: python -m unittest discover -v
+
+  test2:
+    name: Tests2
+    runs-on: windows-latest
+
+    steps:
+      - name: Get repository code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Run 
+        run: git log

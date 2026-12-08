@@ -9,4 +9,4 @@ def square_perimeter(a):
         (int/float): периметр квадрата (4a).
         
     '''
-    return 4
+    return 4 * a
